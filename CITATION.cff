@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using this metadata."
+title: "Solving the One-Dimensional Wave Equation with Physics-Informed Neural Networks"
+authors:
+  - family-names: "Sarkar"
+    given-names: "Subir"
+date-released: 2026-06-25
+version: "1.0.0"
+repository-code: "https://github.com/USERNAME/wave-equation-pinn"
+license: "MIT"
+keywords:
+  - physics-informed neural networks
+  - PINN
+  - wave equation
+  - PyTorch
+  - scientific machine learning

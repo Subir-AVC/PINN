@@ -1,0 +1,51 @@
+Code folder   : /media/subir/Expansion/Ubuntu/PINN/wave equation/codes
+Output folder : /media/subir/Expansion/Ubuntu/PINN/wave equation/output
+Writeup folder: /media/subir/Expansion/Ubuntu/PINN/wave equation/writeup
+PyTorch device: cpu
+Equation        : u_tt = c^2 u_xx
+Domain          : 0 <= x <= 1, 0 <= t <= 1
+Wave speed      : c = 1
+Boundary        : u(0,t)=0 and u(1,t)=0
+Initial shape   : u(x,0)=sin(pi x)
+Initial velocity: u_t(x,0)=0
+Exact solution  : u(x,t)=sin(pi x) cos(pi t)
+Interior collocation points : (2500, 2)
+Left boundary points        : (300, 2)
+Right boundary points       : (300, 2)
+Initial-condition points    : (300, 2)
+Saved training-point plot: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_training_points.png
+Sequential(
+  (0): Linear(in_features=2, out_features=64, bias=True)
+  (1): Tanh()
+  (2): Linear(in_features=64, out_features=64, bias=True)
+  (3): Tanh()
+  (4): Linear(in_features=64, out_features=64, bias=True)
+  (5): Tanh()
+  (6): Linear(in_features=64, out_features=1, bias=True)
+)
+Saved model summary: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_pinn_model_summary.txt
+All training arrays have been converted to PyTorch tensors.
+Epoch     1 | total=9.094085e-01 | PDE=2.598444e-04 | BC=9.593453e-02 | IC_u=8.064261e-01 | IC_ut=6.787968e-03
+Epoch   300 | total=1.023169e-02 | PDE=2.090124e-03 | BC=6.636435e-03 | IC_u=6.610997e-04 | IC_ut=8.440266e-04
+Epoch   600 | total=1.106530e-03 | PDE=5.143642e-04 | BC=3.850528e-04 | IC_u=1.094347e-04 | IC_ut=9.767793e-05
+Epoch   900 | total=1.337121e-03 | PDE=2.649929e-04 | BC=5.777616e-04 | IC_u=1.882789e-04 | IC_ut=3.060876e-04
+Epoch  1200 | total=8.034732e-03 | PDE=7.647698e-04 | BC=4.387417e-03 | IC_u=2.377071e-03 | IC_ut=5.054743e-04
+Epoch  1500 | total=7.990833e-04 | PDE=1.756050e-04 | BC=1.775355e-04 | IC_u=5.689481e-05 | IC_ut=3.890479e-04
+Epoch  1800 | total=1.061489e-03 | PDE=1.515555e-04 | BC=3.511411e-04 | IC_u=4.327642e-05 | IC_ut=5.155162e-04
+Epoch  2100 | total=1.851703e-04 | PDE=6.324456e-05 | BC=4.892300e-05 | IC_u=2.222996e-05 | IC_ut=5.077279e-05
+Epoch  2400 | total=1.638360e-04 | PDE=5.396122e-05 | BC=4.249934e-05 | IC_u=1.980949e-05 | IC_ut=4.756598e-05
+Epoch  2700 | total=1.527212e-04 | PDE=4.742818e-05 | BC=3.904873e-05 | IC_u=2.072538e-05 | IC_ut=4.551891e-05
+Epoch  3000 | total=1.389649e-04 | PDE=4.196683e-05 | BC=3.537194e-05 | IC_u=1.558861e-05 | IC_ut=4.603755e-05
+Saved training history: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_training_history.csv
+Saved loss plot: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_training_loss_curve.png
+MAE         : 2.994325e-03
+RMSE        : 3.715334e-03
+Relative L2 : 7.430921e-03
+Max error   : 1.079143e-02
+Saved metrics table: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_evaluation_metrics.csv
+Saved prediction table: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_predictions_on_grid.csv
+Saved plot: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_predicted_solution_surface.png
+Saved plot: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_solution_slices.png
+Saved plot: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_absolute_error_heatmap.png
+Saved plot: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_exact_vs_predicted_scatter.png
+Saved trained model state dictionary: /media/subir/Expansion/Ubuntu/PINN/wave equation/output/pytorch_pinn_wave_equation_model.pt
