@@ -6,7 +6,7 @@ authors:
     given-names: "Subir"
 date-released: 2026-06-25
 version: "1.0.0"
-repository-code: "https://github.com/USERNAME/wave-equation-pinn"
+repository-code: "https://github.com/Subir-AVC/PINN"
 license: "MIT"
 keywords:
   - physics-informed neural networks
