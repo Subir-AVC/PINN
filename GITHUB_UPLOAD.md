@@ -34,6 +34,37 @@ git push -u origin main
 
 Replace `USERNAME` with your GitHub username or organization name.
 
+For this repository, the remote URL is:
+
+```bash
+https://github.com/Subir-AVC/PINN.git
+```
+
+If Git asks for credentials, use your GitHub username and a GitHub Personal Access Token instead of your account password. GitHub no longer accepts account passwords for command-line HTTPS pushes.
+
+## Current Local Push Commands
+
+The local repository has already been initialized and committed. To push it from this machine after authentication is available, run:
+
+```bash
+cd "/media/subir/Expansion/Ubuntu/PINN/wave-equation-pinn-github"
+git push -u origin main
+```
+
+If HTTPS authentication does not open an interactive prompt in your terminal, create a Personal Access Token on GitHub with repository write permission and use one of these safer routes:
+
+```bash
+git remote set-url origin https://github.com/Subir-AVC/PINN.git
+git push -u origin main
+```
+
+or configure SSH authentication on the machine and then use:
+
+```bash
+git remote set-url origin git@github.com:Subir-AVC/PINN.git
+git push -u origin main
+```
+
 ## Suggested Repository Description
 
 ```text
